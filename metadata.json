@@ -1,0 +1,6 @@
+{
+  "name": "TV Repair & Service Center",
+  "description": "Professional TV service business platform featuring repair booking, a tracked status dashboard, live notifications, responsive WhatsApp widget, and Google Maps location routing.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
